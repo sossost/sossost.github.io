@@ -1,13 +1,333 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>스탄푸</title>
-<link rel="canonical" href="https://sossost.github.io/sutanpu-site/">
-<meta http-equiv="refresh" content="0; url=/sutanpu-site/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>장윤수 (sossost) — Product Engineer 이력서</title>
+  <meta name="description" content="장윤수 (sossost) 이력서. 스탄푸, 마켓 애널리스트 프로젝트 기록.">
+  <link rel="canonical" href="https://sossost.github.io/">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="./resume.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var resolved = saved === "light" || saved === "dark"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = resolved;
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-<p><a href="/sutanpu-site/">스탄푸로 이동해요</a></p>
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <span class="toolbar-back">sossost.github.io</span>
+      <div class="toolbar-actions">
+        <button type="button" class="tool-btn tool-btn-primary" id="print-btn">PDF 저장 / 인쇄</button>
+        <button type="button" class="tool-btn" id="theme-toggle" aria-label="색상 테마 전환">테마 전환</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <!-- HEADER -->
+    <header class="resume-header">
+      <div class="identity">
+        <h1>장윤수 <span class="handle">sossost</span></h1>
+        <p class="role">Product Engineer</p>
+      </div>
+      <ul class="contact-list" aria-label="연락처 및 링크">
+        <li><a href="mailto:shagrat8546@gmail.com">shagrat8546@gmail.com</a></li>
+        <li><a href="https://github.com/sossost" target="_blank" rel="noreferrer">github.com/sossost</a></li>
+        <li><a href="https://sossost.dev" target="_blank" rel="noreferrer">sossost.dev</a></li>
+        <li><a href="https://sossost.github.io/" target="_blank" rel="noreferrer">sossost.github.io</a></li>
+      </ul>
+    </header>
+
+    <!-- PROJECTS -->
+    <section class="resume-section" aria-labelledby="sec-projects">
+      <h2 id="sec-projects">Projects</h2>
+
+      <!-- 01. SUTANPU -->
+      <article class="entry">
+        <header class="entry-head">
+          <div class="entry-title-group">
+            <h3>스탄푸 (Sutanpu)</h3>
+            <span class="entry-role">1인 기획·개발·운영</span>
+            <span class="entry-links">
+              <a href="https://sutanpu.app/" target="_blank" rel="noreferrer">sutanpu.app</a> ·
+              <a href="https://apps.apple.com/app/id6829795097" target="_blank" rel="noreferrer">iOS</a> ·
+              <a href="https://play.google.com/store/apps/details?id=com.sossost.sutanpu" target="_blank" rel="noreferrer">Android</a>
+            </span>
+          </div>
+          <span class="entry-period">2026.11 — Present</span>
+        </header>
+
+        <p class="entry-one-liner">
+          일본 여행 사진을 자동 분석해 방문 도시를 지도에 기록하고, 미방문 소도시·일정·항공 특가를 추천하는 iOS·Android 라이브 앱 및 SEO 웹(197페이지).
+        </p>
+
+        <ul class="metric-strip">
+          <li>누적 신규 <strong><span data-metric="sutanpu.total_new">1,759명</span></strong> · WAU <strong><span data-metric="sutanpu.wau">887명</span></strong></li>
+          <li>첫날 활성화율 <strong><span data-metric="sutanpu.d0_activation">86.4%</span></strong></li>
+          <li>재방문율 <strong>D1 <span data-metric="sutanpu.ret_d1">20%</span> · 7일 내 <span data-metric="sutanpu.ret_d7">41%</span> · 14일 내 <span data-metric="sutanpu.ret_d14">47%</span></strong></li>
+          <li>마케팅 효율 <strong>~3배 개선</strong> (동일 예산 설치 130 → 397건)</li>
+        </ul>
+
+        <ul class="topic-list">
+          <li class="topic">
+            <div class="topic-title">실사용 데이터 기반 성장 및 핵심 가치·타깃 피벗</div>
+            <ul class="sub-list">
+              <li>양대 스토어 출시 후 4주 만에 WAU <strong>47명 → 887명(19배)</strong> 성장, 최근 7일 신규 유저 <strong>86.4%</strong>가 설치 당일 첫 방문 기록 완료, 글로벌 여행 앱 D1 중앙값(16%)을 상회하는 재방문율(<strong>D1 20% · 7일 내 41%</strong>) 달성.</li>
+              <li>PostHog 실사용자 675명 로그 분석에서 4일+ 충성 유저 <strong>86%(18/21명)</strong>가 초기 핵심 지표였던 '찜하기' 없이 기록·일정만 사용 중임을 확인하고, 일본 16곳+ 방문자(64%)의 3일 후 재방문율이 <strong>30%</strong>(1~15곳 12~14%)로 2배 이상 높은 점을 근거로 타깃과 탐색 구조를 헤비 재방문자 중심으로 피벗.</li>
+              <li>광고 소구점을 '소도시 추천'에서 '내 사진첩으로 10초 만에 일본 지도 채우기'로 바꿔 마케팅 효율 <strong>약 3배</strong>(동일 예산 설치 130 → 397건) 개선, 반응 없는 실험(자동 숏폼 평균 조회 139, 클릭 0회 UI 등)은 수치 확인 후 조기 종료.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">UX 개편 · 퍼널 이탈 개선 · 웹/SEO 확장</div>
+            <ul class="sub-list">
+              <li>사진 도장 완료 화면과 첫 탭 동선을 개편(1.0.15)해 완료 후 핵심 보상·공유 전환을 대폭 개선 — <strong>내 일본 지도 카드 진입 12% → 51%(4.3배)</strong>, <strong>카드 공유 시도 6% → 19%(3.2배)</strong>, <strong>사진첩 진입 38% → 60%</strong>(개편 전후 139명 vs 120명, iOS·Android 동시 상승).</li>
+              <li>도시 상세 페이지 방문자의 45%가 이미 다녀온 도시에 기록을 남기러 들어온 유저임을 분리해 신규 탐색 전환율(<strong>17~24%</strong>)을 바로잡고, 공항 환승 사진 오기록(삭제 203건)을 촬영 간격 필터로 차단.</li>
+              <li>Android 사진 스캔 완료율(58.8%)이 iOS(85.8%)보다 27%p 낮은 원인을 권한 요청 이탈로 특정하고 안내·재요청 흐름을 개선해, 사진 전체 허용률 <strong>56.9% → 72.5%(+15.6%p)</strong>, 권한 거절 이탈 <strong>15.3% → 3.9%(-11.4%p)</strong>.</li>
+              <li>앱 설치 전 웹에서 바로 사진 지도를 체험하고 구글포토 ZIP으로 대량 스캔하는 웹 앱(<code>map.sutanpu.app</code>)과, 앱 단일 데이터에서 자동 생성되는 <strong>SEO 정적 웹 197페이지</strong>(도시·직항·여행 소식 31편·영문 25페이지, JSON-LD·사이트맵·IndexNow) 및 번체 중문(<code>zh-Hant</code>) 해외 빌드 구축.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">온디바이스 네이티브 구현 및 번들·메모리 최적화</div>
+            <ul class="sub-list">
+              <li>사진 위치(GPS)를 서버로 전송하지 않고 기기에서 바로 행정구역을 판별하기 위해 Swift/Kotlin 네이티브 모듈(Apple Vision 미학 스코어링 포함)과 일본 1,719개 시·정·촌(57만 꼭짓점) Base64-VLQ 압축·공간 인덱스를 구현해 <strong>5,000장 ~9.6ms</strong> 오프라인 처리.</li>
+              <li>번들·메모리 프로파일링으로 미사용 폰트 제거(<strong>에셋 -15.1MB</strong>), 경계 탐색 테이블 경량화(<code>Int32Array</code>) 및 스캔 후 메모리 해제로 <strong>상주 힙 +57.4MB → +13.3MB(해제 후 +0.6MB)</strong> 절감, 동기 SQLite KV 저장소와 Metro <code>inlineRequires</code>로 초기 깜빡임 제거.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">1인 고속 운영을 지탱하는 자동화·CI 인프라</div>
+            <ul class="sub-list">
+              <li>노선·휴관일 등 여행 정보의 최신성을 유지하기 위해 <strong>외부 출처 4,029건</strong>·직항 61건·연례 행사 70건의 주간 자동 변경 감지 및 회차 자동 반영, 항공권 특가 푸시, 무인 일일 지표 브리핑 파이프라인 구축.</li>
+              <li>커밋 전 증분 검사(<code>check:changed</code>, <strong>1.5초</strong>)와 <strong>전용 Self-hosted CI</strong>·헤드리스 AI 이슈 워커, DB 접근 권한(RLS)·RPC 자동 검증으로 1인 고속 OTA 배포 중 회귀 차단.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <p class="stack-line">
+          <span>Stack</span> React Native (Expo) · TypeScript · Swift / Kotlin Native Module · Supabase (PostgreSQL · RLS · RPC) · PostHog · Sentry · EAS OTA
+        </p>
+      </article>
+
+      <!-- 02. MARKET ANALYST -->
+      <article class="entry">
+        <header class="entry-head">
+          <div class="entry-title-group">
+            <h3>마켓 애널리스트 (Market Analyst)</h3>
+            <span class="entry-role">1인 설계·개발·운영</span>
+            <span class="entry-links">
+              <span>Private</span> ·
+              <a href="https://sossost.dev/posts/market-analyst-introduction" target="_blank" rel="noreferrer">회고 6편</a>
+            </span>
+          </div>
+          <span class="entry-period">2026.03 — Present</span>
+        </header>
+
+        <p class="entry-one-liner">
+          미국 주식 데이터를 매일 수집·분석해 규칙 기반 전략 검증·운용, AI 시장 리포트 발행, 운영 대시보드·B2C 웹·자동매매 실행까지 통합한 8패키지 모노레포 플랫폼.
+        </p>
+
+        <ul class="metric-strip">
+          <li>누적 수익률 <strong>+18.4%</strong> (QQQ -5.9% 대비 <strong>+24.4%p</strong> · Sharpe <strong>1.22</strong>, 101거래일)</li>
+          <li>DB 테스트 <strong>6분 16초 → ~40초 (89% 단축)</strong> · CI 과금 <strong>$0화</strong></li>
+          <li>558만 행 주가 조회 <strong>40s+ → 0.4s (100x)</strong></li>
+          <li>일간 리포트 생성 <strong>297s → 36s</strong></li>
+        </ul>
+
+        <ul class="topic-list">
+          <li class="topic">
+            <div class="topic-title">규칙 기반 주도주 전략 구축 · 운용 성과 · AI 역할 분리</div>
+            <ul class="sub-list">
+              <li>미국 주식 전종목의 일별 가격·재무·매크로 데이터를 자동 수집해 상승 추세·상대강도·수익성 조건으로 종목을 선정·리밸런싱하고, 일간·주간 리포트와 Next.js 운영 대시보드·B2C 웹까지 10개월간 무중단 자동 운영.</li>
+              <li>2026.08~12(101거래일, 실운용·페이퍼 연속 추적 기준) 누적 수익률 <strong>+18.4%</strong>를 기록해 같은 기간 나스닥100(QQQ, -5.9%) 대비 <strong>+24.4%p 초과 수익</strong>, <strong>Sharpe 1.22</strong> 달성.</li>
+              <li>AI 예측 결과를 정량 감사해 이미 일어난 사실 요약이 적중으로 집계되는 한계를 확인한 뒤, 외부 멀티 LLM API 비용을 정리하고 AI(리포트·해석)와 <strong>100% 규칙 기반 매매 엔진</strong>으로 역할을 분리.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">3대 분산 백테스트 클러스터 및 편향 없는 검증 플랫폼</div>
+            <ul class="sub-list">
+              <li>단일 머신 연산 병목을 해결하기 위해 이기종 <strong>3대 머신 분산 실행 디스패처</strong>(전역 슬롯 레지스트리·정산 레인 병렬화·유실 작업 자동 복구·1분 주기 가동 대시보드)를 구축해 <strong>9,000회 이상 멀티 시뮬레이션</strong> 검증 파이프라인 운영.</li>
+              <li>상장폐지 종목 데이터(<strong>+110만 행</strong>)와 <strong>SEC 실제 공시일</strong>(미래 데이터 참조 차단)을 반영하고, 입력 데이터 해시 고정과 결과 열람 전 통과 기준을 먼저 고정하는 평가 체계로 재현성과 객관성 확보.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">CI 비용·속도 혁신 및 24시간 자율 개발·운영 파이프라인</div>
+            <ul class="sub-list">
+              <li>DB 마이그레이션 테스트의 PGlite 인스턴스를 86회 재생성에서 1회 공유로 전환해 실행 시간 <strong>6분 16초 → ~40초(89% 단축)</strong>.</li>
+              <li>PR당 평균 2.7회 실행으로 4일 만에 ~$33 소진되던 GitHub Actions 과금·대기 병목을 <strong>Self-hosted 멀티 러너 이관(과금 $0)</strong> · <strong>Vitest 병렬 샤딩</strong> · Draft PR 게이트 · 문서 전용 PR 분기 · 시크릿 0건 격리로 해결.</li>
+              <li>이슈 자동 트리아지·구현 워커, <strong>24시간 15분 주기 자동 PR 리뷰(96회/일)</strong>, 조건부 자율 머지 게이트(BEHIND 브랜치 자동 갱신·크래시 재실행), 누락 거래일 ETL 자가복구(self-heal)를 구축해 1인 장기 운영 체계 확립.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">대용량 SQL 100배 최적화 · 실행 안전장치 · 커널 장애 규명</div>
+            <ul class="sub-list">
+              <li>558만 행 일별 주가 테이블에서 종목별 최신 가격을 조회하다 타임아웃(40초+)이 나던 쿼리를 <code>MATERIALIZED CTE + LATERAL</code> 구조로 재작성해 <strong>0.4초(100배)</strong>로 단축, 일간 리포트 생성 시간도 <strong>297초 → 36초(7~8배)</strong>로 개선.</li>
+              <li>자동매매 실행을 위해 <strong>계좌 DB 물리 분리</strong>·중복 주문 방지 상태머신·<strong>DB 트리거 기반 킬스위치</strong>·15분 주기 스케줄 감시를 구축하고, 배치 평가 스냅샷을 append-only 저장해 대시보드와 배치 계산 결과 불일치를 차단.</li>
+              <li>운영 서버(macOS)가 약 51일마다 네트워크 연결 고갈(<code>TIME_WAIT</code> 누적)로 멈추는 장애를 추적해, macOS 커널 32비트 타이머의 <strong>49.7일 오버플로 버그</strong>로 원인 특정·대조 검증.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <p class="stack-line">
+          <span>Stack</span> TypeScript (Monorepo) · Node.js · Next.js · PostgreSQL (Supabase) · Drizzle ORM · Vitest · Playwright · Claude Agent · Self-hosted CI · macOS launchd
+        </p>
+      </article>
+
+      <!-- 03. 3D SHORTS AUTOMATION -->
+      <article class="entry">
+        <header class="entry-head">
+          <div class="entry-title-group">
+            <h3>코드 기반 3D 애니메이션 쇼츠 자동 제작 파이프라인</h3>
+            <span class="entry-role">1인 설계·개발·운영</span>
+            <span class="entry-links">
+              <span>익명 채널 운영 · Private</span>
+            </span>
+          </div>
+          <span class="entry-period">2026.12 — Present</span>
+        </header>
+
+        <p class="entry-one-liner">
+          스토리 기획·AI 품질 검수·Godot/Blender 코드 기반 3D 렌더링·로컬 음성 합성·유튜브 성과 계측까지 자동화한 숏폼 제작 시스템.
+        </p>
+
+        <ul class="metric-strip">
+          <li>누적 조회 <strong><span data-metric="shorts.total_views">135만+ 회</span></strong></li>
+          <li>10만+ 조회 영상 <strong><span data-metric="shorts.hits_100k">5편</span></strong> (최고 <strong><span data-metric="shorts.max_views">36.2만+</span></strong>)</li>
+          <li>구독자 <strong><span data-metric="shorts.subs">700명+</span></strong> · 계속 시청률 <strong><span data-metric="shorts.stayed_range">75~79%</span></strong></li>
+          <li>평균 시청 <strong>90~103초</strong> · 1인 일 2~3편 제작</li>
+        </ul>
+
+        <ul class="topic-list">
+          <li class="topic">
+            <div class="topic-title">성공 채널 데이터 분석 기반 포맷 선정 및 시청 이탈 개선</div>
+            <ul class="sub-list">
+              <li>주제 선정 단계부터 한국 쇼츠 상위 100개 차트·무얼굴 채널 34개·<strong>동일 장르 경쟁 채널 21개</strong>의 조회 중앙값·대본 길이·전개 구조를 정량 수집·분석해, 수익화 정책 리스크 없이 1인 자동화로 승산 있는 오리지널 3D 스토리 포맷을 도출.</li>
+              <li>출시 후 스튜디오 시청 곡선과 대본 타임스탬프를 매핑해 초기 영상의 <strong>첫 11.9초 이탈(42%)</strong>과 느린 발화 속도(초당 4.3자, 장르 평균의 절반)를 병목으로 규명.</li>
+              <li>1.5배속 발화·첫 3초 핵심 사건 시각화·자막/음성 싱크 및 대사 가청성 자동 검사를 도입해, 초기 5편 평균 ~2,450회 → <strong>10만+ 영상 5편 연속 달성(최고 36.2만+ 회)</strong> 및 개시 12일 만에 <strong>누적 135만+ 조회·구독자 700명+</strong> 돌파.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">실측·히트작 역검증 기반 AI 품질 게이트 설계</div>
+            <ul class="sub-list">
+              <li>LLM에게 "재밌는지"를 직접 묻는 방식이 실제 330쌍 대조에서 55% 정확도에 그침을 실측한 뒤, 모델은 사실·인과·규칙 일관성만 추출하고 통과 여부는 규칙 기반 코드가 판정하도록 전환(<strong>정확도 55% → 63%</strong> 및 치명 결함 차단).</li>
+              <li>레포 외부 격리 환경의 블라인드 모델로 첫 3초 그림 이해도를 자동 검증하고, 타 채널 <strong>200만+ 조회 히트작 6편</strong>을 검사기에 역투입해 과잉 차단 규칙을 보정·핵심 공통 규칙만 게이트로 고정.</li>
+            </ul>
+          </li>
+
+          <li class="topic">
+            <div class="topic-title">코드 기반 3D 렌더링 자동화 및 제작 비용·시간 단축</div>
+            <ul class="sub-list">
+              <li>편마다 장면 코드를 새로 작성하던 구조를 공용 장면·소리 부품 라이브러리로 전환(23개 대사 중 <strong>22개 재사용</strong>)하고, 1분 러프컷 선검증 → <strong>2대 Mac 분산 렌더링(약 10분 단축)</strong> → <strong>부분 프레임 재렌더(3,675장 중 218장, 2분 반)</strong> 파이프라인 구축.</li>
+              <li>로컬 TTS 다중 생성·STT 받아쓰기 싱크 검증·문장 끝 음량 보정·최종 믹싱 대사 가청성 검사를 자동화해 <strong>1인 일 2~3편 발행</strong> 생산성 확보.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <p class="stack-line">
+          <span>Stack</span> TypeScript · Python · Godot · Blender · Local TTS / STT · Claude Agent · Multi-Mac Split Render · YouTube Studio Analytics
+        </p>
+      </article>
+    </section>
+
+    <!--
+      ====================================================================
+      TODO: 이전 회사 경력을 추가하려면 아래 섹션 주석을 해제해 채우세요.
+      <section class="resume-section" aria-labelledby="sec-work">
+        <h2 id="sec-work">Work Experience</h2>
+        <article class="entry">
+          <header class="entry-head">
+            <div class="entry-title-group">
+              <h3>회사명</h3>
+              <span class="entry-role">Frontend Engineer</span>
+            </div>
+            <span class="entry-period">YYYY.MM — YYYY.MM</span>
+          </header>
+          <ul class="topic-list">
+            <li class="topic">
+              <div class="topic-title">핵심 프로젝트 제목</div>
+              <ul class="sub-list">
+                <li>문제와 해결 내용, 수치 결과.</li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+      </section>
+      ====================================================================
+    -->
+
+    <!-- WRITING -->
+    <section class="resume-section" aria-labelledby="sec-writing">
+      <h2 id="sec-writing">Writing <span class="heading-sub">sossost.dev</span></h2>
+      <ul class="writing-compact">
+        <li>
+          <span class="w-date">2026.10</span>
+          <a href="https://sossost.dev/posts/market-analyst-done-is-not-result" target="_blank" rel="noreferrer"><strong>완료는 결과가 아니다</strong></a>
+          <span class="w-desc">— 백테스트 숨은 결함과 AI 에이전트 결과를 검증하는 구조</span>
+        </li>
+        <li>
+          <span class="w-date">2026.09</span>
+          <a href="https://sossost.dev/posts/market-analyst-informative-claims" target="_blank" rel="noreferrer"><strong>옳은 말은 정보가 아니다</strong></a>
+          <span class="w-desc">— AI 예측 적중률 98%의 함정과 허수 지표 감사</span>
+        </li>
+        <li>
+          <span class="w-date">2026.09</span>
+          <a href="https://sossost.dev/posts/market-analyst-data-quality" target="_blank" rel="noreferrer"><strong>시스템은 더 조용하게 틀린다</strong></a>
+          <span class="w-desc">— 에러 없이 틀리는 데이터 파이프라인을 드러내는 설계</span>
+        </li>
+        <li>
+          <span class="w-date">2026.05</span>
+          <a href="https://sossost.dev/posts/ai-operations-engineering-agent-as-organization" target="_blank" rel="noreferrer"><strong>에이전트는 조직이다 · 울타리는 타입이다</strong></a>
+          <span class="w-desc">— AI 에이전트 아키텍처·가드레일 설계 시리즈</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="resume-footer">
+      <span>장윤수 (sossost) · Product Engineer</span>
+      <span><span data-metric="meta.updated_at">2026.12.27</span> · https://sossost.github.io/</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var printBtn = document.getElementById("print-btn");
+      if (printBtn) {
+        printBtn.addEventListener("click", function () {
+          window.print();
+        });
+      }
+
+      var toggleBtn = document.getElementById("theme-toggle");
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          var current = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+          var next = current === "dark" ? "light" : "dark";
+          document.documentElement.dataset.theme = next;
+          try {
+            localStorage.setItem("theme", next);
+          } catch (e) {}
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
